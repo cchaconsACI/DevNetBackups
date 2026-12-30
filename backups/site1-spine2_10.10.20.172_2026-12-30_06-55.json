@@ -423,34 +423,6 @@
                     "timeout": 0
                   },
                   {
-                    "id": "eth1/3",
-                    "deleteAdjOnMacDelete": "disabled",
-                    "duplicateIpDetectionForUnnumberedSvi": "disabled",
-                    "gratuitousHsrpDup": "enabled",
-                    "gratuitousRequest": "enabled",
-                    "gratuitousUpdate": "enabled",
-                    "intfCacheLimit": 0,
-                    "localProxyArp": "disabled",
-                    "localProxyArpNoHwFlood": "disabled",
-                    "proxyArp": "disabled",
-                    "resolveARPOutsideSubnet": "disabled",
-                    "timeout": 0
-                  },
-                  {
-                    "id": "eth1/25",
-                    "deleteAdjOnMacDelete": "disabled",
-                    "duplicateIpDetectionForUnnumberedSvi": "disabled",
-                    "gratuitousHsrpDup": "enabled",
-                    "gratuitousRequest": "enabled",
-                    "gratuitousUpdate": "enabled",
-                    "intfCacheLimit": 0,
-                    "localProxyArp": "disabled",
-                    "localProxyArpNoHwFlood": "disabled",
-                    "proxyArp": "disabled",
-                    "resolveARPOutsideSubnet": "disabled",
-                    "timeout": 0
-                  },
-                  {
                     "id": "eth1/9",
                     "deleteAdjOnMacDelete": "disabled",
                     "duplicateIpDetectionForUnnumberedSvi": "disabled",
@@ -536,6 +508,48 @@
                   },
                   {
                     "id": "eth1/51",
+                    "deleteAdjOnMacDelete": "disabled",
+                    "duplicateIpDetectionForUnnumberedSvi": "disabled",
+                    "gratuitousHsrpDup": "enabled",
+                    "gratuitousRequest": "enabled",
+                    "gratuitousUpdate": "enabled",
+                    "intfCacheLimit": 0,
+                    "localProxyArp": "disabled",
+                    "localProxyArpNoHwFlood": "disabled",
+                    "proxyArp": "disabled",
+                    "resolveARPOutsideSubnet": "disabled",
+                    "timeout": 0
+                  },
+                  {
+                    "id": "eth1/55",
+                    "deleteAdjOnMacDelete": "disabled",
+                    "duplicateIpDetectionForUnnumberedSvi": "disabled",
+                    "gratuitousHsrpDup": "enabled",
+                    "gratuitousRequest": "enabled",
+                    "gratuitousUpdate": "enabled",
+                    "intfCacheLimit": 0,
+                    "localProxyArp": "disabled",
+                    "localProxyArpNoHwFlood": "disabled",
+                    "proxyArp": "disabled",
+                    "resolveARPOutsideSubnet": "disabled",
+                    "timeout": 0
+                  },
+                  {
+                    "id": "vlan40",
+                    "deleteAdjOnMacDelete": "disabled",
+                    "duplicateIpDetectionForUnnumberedSvi": "disabled",
+                    "gratuitousHsrpDup": "enabled",
+                    "gratuitousRequest": "enabled",
+                    "gratuitousUpdate": "enabled",
+                    "intfCacheLimit": 0,
+                    "localProxyArp": "disabled",
+                    "localProxyArpNoHwFlood": "disabled",
+                    "proxyArp": "disabled",
+                    "resolveARPOutsideSubnet": "disabled",
+                    "timeout": 0
+                  },
+                  {
+                    "id": "eth1/7",
                     "deleteAdjOnMacDelete": "disabled",
                     "duplicateIpDetectionForUnnumberedSvi": "disabled",
                     "gratuitousHsrpDup": "enabled",
@@ -661,7 +675,21 @@
                     "timeout": 0
                   },
                   {
-                    "id": "eth1/7",
+                    "id": "eth1/3",
+                    "deleteAdjOnMacDelete": "disabled",
+                    "duplicateIpDetectionForUnnumberedSvi": "disabled",
+                    "gratuitousHsrpDup": "enabled",
+                    "gratuitousRequest": "enabled",
+                    "gratuitousUpdate": "enabled",
+                    "intfCacheLimit": 0,
+                    "localProxyArp": "disabled",
+                    "localProxyArpNoHwFlood": "disabled",
+                    "proxyArp": "disabled",
+                    "resolveARPOutsideSubnet": "disabled",
+                    "timeout": 0
+                  },
+                  {
+                    "id": "eth1/25",
                     "deleteAdjOnMacDelete": "disabled",
                     "duplicateIpDetectionForUnnumberedSvi": "disabled",
                     "gratuitousHsrpDup": "enabled",
@@ -956,20 +984,6 @@
                   },
                   {
                     "id": "eth1/50",
-                    "deleteAdjOnMacDelete": "disabled",
-                    "duplicateIpDetectionForUnnumberedSvi": "disabled",
-                    "gratuitousHsrpDup": "enabled",
-                    "gratuitousRequest": "enabled",
-                    "gratuitousUpdate": "enabled",
-                    "intfCacheLimit": 0,
-                    "localProxyArp": "disabled",
-                    "localProxyArpNoHwFlood": "disabled",
-                    "proxyArp": "disabled",
-                    "resolveARPOutsideSubnet": "disabled",
-                    "timeout": 0
-                  },
-                  {
-                    "id": "eth1/55",
                     "deleteAdjOnMacDelete": "disabled",
                     "duplicateIpDetectionForUnnumberedSvi": "disabled",
                     "gratuitousHsrpDup": "enabled",
@@ -2620,6 +2634,10 @@
                     "ctrl": "port-unreachable,redirect"
                   },
                   {
+                    "id": "vlan40",
+                    "ctrl": "port-unreachable,redirect"
+                  },
+                  {
                     "id": "eth1/3",
                     "ctrl": "port-unreachable,redirect"
                   },
@@ -2915,28 +2933,10 @@
                 "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/61']"
               },
               {
-                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/59']"
-              },
-              {
                 "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/57']"
               },
               {
                 "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/56']"
-              },
-              {
-                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/25']"
-              },
-              {
-                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/53']"
-              },
-              {
-                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/22']"
-              },
-              {
-                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/14']"
-              },
-              {
-                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/3']"
               },
               {
                 "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/20']"
@@ -2948,28 +2948,37 @@
                 "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/19']"
               },
               {
-                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/31']"
-              },
-              {
-                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/7']"
-              },
-              {
-                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/16']"
-              },
-              {
                 "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/13']"
+              },
+              {
+                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/15']"
               },
               {
                 "tDn": "/System/intf-items/svi-items/If-list[id='vlan1']"
               },
               {
-                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/2']"
+                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/14']"
+              },
+              {
+                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/22']"
               },
               {
                 "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/26']"
               },
               {
-                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/15']"
+                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/2']"
+              },
+              {
+                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/3']"
+              },
+              {
+                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/31']"
+              },
+              {
+                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/16']"
+              },
+              {
+                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/7']"
               },
               {
                 "tDn": "/System/intf-items/lb-items/LbRtdIf-list[id='lo0']"
@@ -2979,6 +2988,15 @@
               },
               {
                 "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/18']"
+              },
+              {
+                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/58']"
+              },
+              {
+                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/55']"
+              },
+              {
+                "tDn": "/System/intf-items/lb-items/LbRtdIf-list[id='lo254']"
               },
               {
                 "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/11']"
@@ -2996,19 +3014,16 @@
                 "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/27']"
               },
               {
+                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/59']"
+              },
+              {
+                "tDn": "/System/intf-items/svi-items/If-list[id='vlan40']"
+              },
+              {
                 "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/17']"
               },
               {
                 "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/8']"
-              },
-              {
-                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/58']"
-              },
-              {
-                "tDn": "/System/intf-items/lb-items/LbRtdIf-list[id='lo254']"
-              },
-              {
-                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/55']"
               },
               {
                 "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/12']"
@@ -3021,6 +3036,12 @@
               },
               {
                 "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/4']"
+              },
+              {
+                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/25']"
+              },
+              {
+                "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/53']"
               },
               {
                 "tDn": "/System/intf-items/phys-items/PhysIf-list[id='eth1/28']"
@@ -10196,6 +10217,27 @@
       "svi-items": {
         "If-list": [
           {
+            "id": "vlan40",
+            "adminSt": "down",
+            "autostate": true,
+            "bw": 1000000,
+            "carDel": 100,
+            "delay": 1,
+            "inbMgmt": false,
+            "loadIntvl1": 60,
+            "loadIntvl2": 300,
+            "loadIntvl3": 60,
+            "mac": "52:06:59:82:1B:08",
+            "medium": "bcast",
+            "mtu": 1500,
+            "mtuInherit": true,
+            "rtvrfMbr-items": {
+              "tDn": "/System/inst-items/Inst-list[name='default']"
+            },
+            "snmpTrap": true,
+            "vlanId": 40
+          },
+          {
             "id": "vlan1",
             "adminSt": "down",
             "autostate": true,
@@ -10446,6 +10488,24 @@
               "autoDiscard": "disabled",
               "if-items": {
                 "If-list": [
+                  {
+                    "id": "vlan40",
+                    "addr-items": {
+                      "Addr-list": [
+                        {
+                          "addr": "11.11.11.11/24",
+                          "pref": 0,
+                          "tag": 0,
+                          "type": "primary",
+                          "useBia": "disabled"
+                        }
+                      ]
+                    },
+                    "directedBroadcast": "disabled",
+                    "dropGlean": "disabled",
+                    "forward": "disabled",
+                    "urpf": "disabled"
+                  },
                   {
                     "id": "eth1/3",
                     "addr-items": {
@@ -13276,22 +13336,7 @@
               "stormCtrlCpuArp": 0
             },
             {
-              "id": "eth1/64",
-              "stormCtrlCpuAll": 2000,
-              "stormCtrlCpuArp": 0
-            },
-            {
-              "id": "eth1/3",
-              "stormCtrlCpuAll": 2000,
-              "stormCtrlCpuArp": 0
-            },
-            {
-              "id": "eth1/25",
-              "stormCtrlCpuAll": 2000,
-              "stormCtrlCpuArp": 0
-            },
-            {
-              "id": "eth1/24",
+              "id": "eth1/55",
               "stormCtrlCpuAll": 2000,
               "stormCtrlCpuArp": 0
             },
@@ -13316,6 +13361,11 @@
               "stormCtrlCpuArp": 0
             },
             {
+              "id": "vlan40",
+              "stormCtrlCpuAll": 2000,
+              "stormCtrlCpuArp": 0
+            },
+            {
               "id": "eth1/36",
               "stormCtrlCpuAll": 2000,
               "stormCtrlCpuArp": 0
@@ -13327,11 +13377,6 @@
             },
             {
               "id": "vlan1",
-              "stormCtrlCpuAll": 2000,
-              "stormCtrlCpuArp": 0
-            },
-            {
-              "id": "eth1/55",
               "stormCtrlCpuAll": 2000,
               "stormCtrlCpuArp": 0
             },
@@ -13361,6 +13406,41 @@
               "stormCtrlCpuArp": 0
             },
             {
+              "id": "eth1/64",
+              "stormCtrlCpuAll": 2000,
+              "stormCtrlCpuArp": 0
+            },
+            {
+              "id": "eth1/3",
+              "stormCtrlCpuAll": 2000,
+              "stormCtrlCpuArp": 0
+            },
+            {
+              "id": "eth1/24",
+              "stormCtrlCpuAll": 2000,
+              "stormCtrlCpuArp": 0
+            },
+            {
+              "id": "eth1/25",
+              "stormCtrlCpuAll": 2000,
+              "stormCtrlCpuArp": 0
+            },
+            {
+              "id": "eth1/5",
+              "stormCtrlCpuAll": 2000,
+              "stormCtrlCpuArp": 0
+            },
+            {
+              "id": "eth1/6",
+              "stormCtrlCpuAll": 2000,
+              "stormCtrlCpuArp": 0
+            },
+            {
+              "id": "eth1/7",
+              "stormCtrlCpuAll": 2000,
+              "stormCtrlCpuArp": 0
+            },
+            {
               "id": "eth1/37",
               "stormCtrlCpuAll": 2000,
               "stormCtrlCpuArp": 0
@@ -13382,31 +13462,6 @@
             },
             {
               "id": "eth1/15",
-              "stormCtrlCpuAll": 2000,
-              "stormCtrlCpuArp": 0
-            },
-            {
-              "id": "eth1/5",
-              "stormCtrlCpuAll": 2000,
-              "stormCtrlCpuArp": 0
-            },
-            {
-              "id": "eth1/17",
-              "stormCtrlCpuAll": 2000,
-              "stormCtrlCpuArp": 0
-            },
-            {
-              "id": "eth1/23",
-              "stormCtrlCpuAll": 2000,
-              "stormCtrlCpuArp": 0
-            },
-            {
-              "id": "eth1/7",
-              "stormCtrlCpuAll": 2000,
-              "stormCtrlCpuArp": 0
-            },
-            {
-              "id": "eth1/6",
               "stormCtrlCpuAll": 2000,
               "stormCtrlCpuArp": 0
             },
@@ -13446,12 +13501,22 @@
               "stormCtrlCpuArp": 0
             },
             {
-              "id": "lo0",
+              "id": "eth1/17",
+              "stormCtrlCpuAll": 2000,
+              "stormCtrlCpuArp": 0
+            },
+            {
+              "id": "eth1/23",
               "stormCtrlCpuAll": 2000,
               "stormCtrlCpuArp": 0
             },
             {
               "id": "eth1/11",
+              "stormCtrlCpuAll": 2000,
+              "stormCtrlCpuArp": 0
+            },
+            {
+              "id": "lo0",
               "stormCtrlCpuAll": 2000,
               "stormCtrlCpuArp": 0
             },
