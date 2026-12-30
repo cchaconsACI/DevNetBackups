@@ -1,0 +1,6 @@
+[
+  {"name": "site1-spine1", "ip": "10.10.20.171"},
+  {"name": "site1-spine2", "ip": "10.10.20.172"},
+  {"name": "backbone", "ip": "10.10.20.177"},
+  {"name": "site2-spine1", "ip": "10.10.20.178"}
+]

@@ -6,15 +6,16 @@ from datetime import datetime
 # Suppress self-signed SSL certificate warnings
 requests.packages.urllib3.disable_warnings()
 
-devices = [
-    {"name": "site1-spine1", "ip": "10.10.20.171"},
-    {"name": "site1-spine2", "ip": "10.10.20.172"},
-    {"name": "backbone", "ip": "10.10.20.177"},
-    {"name": "site2-spine1", "ip": "10.10.20.178"},
-]
+# Load device inventory from devices.json
+inventory_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "devices.json")
+with open(inventory_path, "r") as f:
+    devices = json.load(f)
 
-USERNAME = "admin"
-PASSWORD = "C1sco12345"
+USERNAME = os.environ.get("NXOS_USER")
+PASSWORD = os.environ.get("NXOS_PASS")
+
+if not USERNAME or not PASSWORD:
+    raise ValueError("Missing NXOS_USER or NXOS_PASS environment variables.")
 
 backup_dir = os.path.expanduser("~/DevNetBackups/backups")
 os.makedirs(backup_dir, exist_ok=True)

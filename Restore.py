@@ -6,25 +6,22 @@ import requests
 # Suppress self-signed SSL certificate warnings
 requests.packages.urllib3.disable_warnings()
 
-devices = [
-    {"name": "site1-spine1", "ip": "10.10.20.171"},
-    {"name": "site1-spine2", "ip": "10.10.20.172"},
-    {"name": "backbone", "ip": "10.10.20.177"},
-    {"name": "site2-spine1", "ip": "10.10.20.178"},
-]
+# Load device inventory from devices.json
+inventory_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "devices.json")
+with open(inventory_path, "r") as f:
+    devices = json.load(f)
 
-USERNAME = "admin"
-PASSWORD = "C1sco12345"
+USERNAME = os.environ.get("NXOS_USER")
+PASSWORD = os.environ.get("NXOS_PASS")
+
+if not USERNAME or not PASSWORD:
+    raise ValueError("Missing NXOS_USER or NXOS_PASS environment variables.")
 
 backup_dir = os.path.expanduser("~/DevNetBackups/backups")
 
 restconf_headers = {
     "Accept": "application/yang.data+json",
     "Content-Type": "application/yang.data+json",
-}
-
-nxapi_headers = {
-    "Content-Type": "application/json",
 }
 
 PRIORITY_ORDER = [
@@ -48,8 +45,6 @@ for dev in devices:
         continue
 
     latest_backup = matching_files[-1]
-    nxapi_url = f"https://{dev['ip']}/ins"
-
     print(f"Restoring {dev['name']} ({dev['ip']}) from {os.path.basename(latest_backup)}...")
 
     try:
@@ -73,7 +68,6 @@ for dev in devices:
 
             child_url = f"https://{dev['ip']}/restconf/data/Cisco-NX-OS-device:System/{child_key}"
 
-            # Send child_value directly without wrapping it in {child_key: ...}
             res = requests.patch(
                 child_url,
                 auth=(USERNAME, PASSWORD),
@@ -88,35 +82,7 @@ for dev in devices:
             elif child_key in PRIORITY_ORDER:
                 print(f"  [WARN] {child_key} ({res.status_code}): {res.text.strip()}")
 
-        # Save running-config to startup-config using NX-API CLI
-        save_payload = {
-            "ins_api": {
-                "version": "1.0",
-                "type": "cli_conf",
-                "chunk": "0",
-                "sid": "1",
-                "input": "copy running-config startup-config",
-                "output_format": "json",
-            }
-        }
-
-        save_response = requests.post(
-            nxapi_url,
-            auth=(USERNAME, PASSWORD),
-            headers=nxapi_headers,
-            json=save_payload,
-            verify=False,
-            timeout=30,
-        )
-        save_response.raise_for_status()
-
-        save_result = save_response.json()
-        cli_code = save_result["ins_api"]["outputs"]["output"]["code"]
-        if str(cli_code) == "200":
-            print("  [OK] Saved running-config to startup-config")
-        else:
-            msg = save_result["ins_api"]["outputs"]["output"].get("msg", "Unknown error")
-            print(f"  [WARNING] Save failed: {msg}")
+        print(f"  [DONE] Finished restoring {dev['name']} ({dev['ip']})")
 
     except Exception as e:
         print(f"  [FAILED] {dev['name']} ({dev['ip']}): {e}")
